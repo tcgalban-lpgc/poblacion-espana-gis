@@ -4,7 +4,7 @@ Data analytics and geospatial visualization project exploring the territorial ev
 
 ## 📊 Interactive Dashboard
 Explore the interactive choropleth map and country-of-origin charts directly in your browser (desktop & mobile):
-👉 **[Open Interactive Dashboard](https://github.io)**
+👉 **[Open Interactive Dashboard](https://tcgalban-lpgc.github.io/poblacion-espana-gis/)**
 
 ## 🔍 Key Insights
 * **Relative growth vs. absolute volume:** Regions like Asturias (+54.9%) and Castilla y León (+54.0%) lead in percentage growth due to a smaller baseline, while Catalonia (+575,480), Comunitat Valenciana (+493,086), and Madrid (+471,041) absorb the largest absolute population increase.
